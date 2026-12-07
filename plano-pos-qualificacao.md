@@ -156,3 +156,16 @@ O modelo ficou centrado no enfermeiro, o que não é problema em si, mas a naveg
 - Resolução Cofen nº 735/2024 (enfermeiro navegador): https://www.cofen.gov.br/wp-content/uploads/2024/01/Resolucao-Cofen-no-735-2024-Normatiza-a-atuacao-do-Enfermeiro-navegador-e-do-Enfermeiro-clinico-especialista.pdf
 - Resolução Cofen nº 736/2024 (Processo de Enfermagem): https://cofen.gov.br/wp-content/uploads/2024/01/Resolucao-736-2024.pdf
 - Lei nº 15.378/2026 (Estatuto dos Direitos do Paciente): https://planalto.gov.br/ccivil_03/_ato2023-2026/2026/lei/L15378.htm
+
+## Status (aplicado na cópia revisada da dissertação)
+
+Alterações aplicadas em uma cópia do Google Docs, com o texto novo destacado em amarelo. O original não foi alterado.
+
+Pendências da autora:
+- Rodar a nova busca e preencher: data, número de registros por base (Quadro 2), resultados da seção 5.1, fluxograma e Quadros 3 e 4, número de estudos no resumo/abstract e na seção 6.5.
+- Confirmar se a BDENF entra na busca.
+- Complementar o cenário (4.2): transplantes por ano e composição da equipe.
+- Validar o Quadro 6 (contribuição da experiência clínica).
+- Verificar com as orientadoras a comunicação ao CEP (4.6).
+- Importar as referências 37–55 no Zotero e converter as citações novas (texto simples) em citações do Zotero; refs 29 (Lynn), 30 (Polit) e 31 (Inker) deixaram de ser citadas.
+- Atualizar sumário e listas de quadros, tabelas e figuras no Google Docs.
